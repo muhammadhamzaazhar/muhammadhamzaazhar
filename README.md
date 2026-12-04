@@ -81,10 +81,5 @@ I build full-stack web apps, train deep learning models for computer vision and 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=muhammadhamzaazhar&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00E5FF&icon_color=8B5CF6&text_color=c9d1d9" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhamzaazhar&layout=compact&hide_border=true&bg_color=0d1117&title_color=00E5FF&text_color=c9d1d9" alt="Top languages">
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=muhammadhamzaazhar&theme=dark&hide_border=true&background=0d1117&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF" alt="GitHub streak">
 </p>
