@@ -78,19 +78,6 @@ I build full-stack web apps, train deep learning models for computer vision and 
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | What it does | Links |
-| --- | --- | --- |
-| **Deepfake Video Detection** | Final-year thesis: flags deepfakes by combining optical artifacts with blood-flow (Transdermal Optical Imaging) features, served through a web app. | [Live](https://skintegrity-deepfake-detection.vercel.app/) · [Code](https://github.com/muhammadhamzaazhar/DeepFake-Video-Detection) |
-| **Lungs Disease Detection** | Multi-label classification of 14 thoracic diseases on NIH ChestX-ray14 with focal loss and Grad-CAM. Mean test AUC 0.831. | [Code](https://github.com/muhammadhamzaazhar/Automated-Lungs-Disease-Detection-ChestXray14) |
-| **Mitotic Cell Classification** | Explainable classifier for atypical vs normal mitotic figures: Virchow2 foundation model, LoRA fine-tuning, Grad-CAM++. ROC-AUC 0.945. | [Code](https://github.com/muhammadhamzaazhar/Explainable-System-For-Mitosis-Cell-Classification) |
-| **Arabic Sentiment Analysis** | Classifies Arabic app reviews as positive, negative or neutral; FastAPI backend behind a Next.js UI. | [Live](https://arabic-sentiment-analysis-app.vercel.app/) · [Code](https://github.com/muhammadhamzaazhar/Arabic-Sentiment-Analysis) |
-| **AI Persona** | Real-time digital persona on Anam AI: talk or type, and a lifelike avatar replies with synchronized facial expressions. | [Live](https://anam-ai-persona.vercel.app/) · [Code](https://github.com/muhammadhamzaazhar/Anam-AI-Persona) |
-| **QuoteM8** | AI receptionist and quoting platform for trades businesses: answers enquiries and sends quotes or invoices in minutes. | [Live](https://quotem8.ai/) |
-
----
-
 ### 📊 GitHub Stats
 
 <p align="center">
